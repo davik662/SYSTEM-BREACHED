@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HACKER ZONE | СИСТЕМА ВЗЛОМАНА</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Фон матрицы -->
+    <canvas id="matrix-canvas"></canvas>
+    
+    <!-- Главный контейнер -->
+    <div class="container">
+        <!-- Заголовок -->
+        <header class="header">
+            <div class="glitch-text" data-text="SYSTEM BREACHED">SYSTEM BREACHED</div>
+            <div class="subtitle">ДОСТУП К ТЕРМИНАЛУ ПОЛУЧЕН</div>
+            <div class="warning">⚠️ НЕСАНКЦИОНИРОВАННЫЙ ДОСТУП ОБНАРУЖЕН ⚠️</div>
+        </header>
+
+        <!-- Терминал -->
+        <section class="terminal-section">
+            <div class="terminal">
+                <div class="terminal-header">
+                    <div class="terminal-controls">
+                        <span class="control red"></span>
+                        <span class="control yellow"></span>
+                        <span class="control green"></span>
+                    </div>
+                    <div class="terminal-title">root@darkweb:~$</div>
+                </div>
+                <div class="terminal-body">
+                    <div id="terminal-output">
+                        <div class="line">Инициализация системы взлома...</div>
+                        <div class="line">Сканирование сети... <span class="success">[OK]</span></div>
+                        <div class="line">Обход брандмауэра... <span class="success">[OK]</span></div>
+                        <div class="line">Получение административных привилегий... <span class="success">[OK]</span></div>
+                        <div class="line typing-line">Добро пожаловать в ТЕМНУЮ СТОРОНУ интернета...</div>
+                    </div>
+                    <div class="terminal-input">
+                        <span class="prompt">root@darkweb:~$ </span>
+                        <span id="typing-cursor">█</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Информационные панели -->
+        <section class="info-panels">
+            <div class="panel">
+                <h3>🔥 АКТИВНЫЕ АТАКИ</h3>
+                <div class="attack-list">
+                    <div class="attack-item">DDoS → target-site.com</div>
+                    <div class="attack-item">SQL Injection → database.gov</div>
+                    <div class="attack-item">Bruteforce → admin-panel.net</div>
+                </div>
+            </div>
+            
+            <div class="panel">
+                <h3>💀 СТАТИСТИКА</h3>
+                <div class="stats">
+                    <div class="stat">Взломанных систем: <span class="number" data-target="1337">0</span></div>
+                    <div class="stat">Активных ботов: <span class="number" data-target="9999">0</span></div>
+                    <div class="stat">Украденных паролей: <span class="number" data-target="666666">0</span></div>
+                </div>
+            </div>
+
+            <div class="panel">
+                <h3>🎯 ЦЕЛИ</h3>
+                <div class="targets">
+                    <div class="target compromised">ЦБ России - СКОМПРОМЕТИРОВАН</div>
+                    <div class="target in-progress">Пентагон - В ПРОЦЕССЕ</div>
+                    <div class="target queued">NASA - В ОЧЕРЕДИ</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Предупреждение -->
+        <section class="warning-section">
+            <div class="skull">💀</div>
+            <h2>ВНИМАНИЕ!</h2>
+            <p>Вы находитесь в запретной зоне интернета. Все ваши действия отслеживаются.</p>
+            <p class="threat">Не заходите на этот сайт. Я уже рядом. Я найду вас и забаню навсегда.</p>
+            <button class="danger-btn" id="ignore-btn">ИГНОРИРОВАТЬ ПРЕДУПРЕЖДЕНИЕ</button>
+        </section>
+
+        <!-- Панель "Ты найден" -->
+        <section class="threat-panel">
+            <div class="threat-grid">
+                <div class="threat-card">
+                    <h4>ТВОЙ IP</h4>
+                    <div id="fake-ip" class="mono big">0.0.0.0</div>
+                </div>
+                <div class="threat-card">
+                    <h4>ЛОКАЦИЯ</h4>
+                    <div id="fake-loc" class="mono">Unknown</div>
+                </div>
+                <div class="threat-card">
+                    <h4>БАН-ОБРАТНЫЙ ОТСЧЕТ</h4>
+                    <div id="ban-timer" class="mono big danger">00:30</div>
+                </div>
+            </div>
+            <div class="threat-marquee" aria-hidden="true">
+                <span>НЕ ЗАХОДИ • Я ВИЖУ ТЕБЯ • СИСТЕМА ВАС НАШЛА • ДОСТУП БУДЕТ ЗАКРЫТ • </span>
+                <span>НЕ ЗАХОДИ • Я ВИЖУ ТЕБЯ • СИСТЕМА ВАС НАШЛА • ДОСТУП БУДЕТ ЗАКРЫТ • </span>
+            </div>
+        </section>
+
+        <!-- Сканер системы -->
+        <section class="scanner">
+            <h3>🔍 СКАНИРОВАНИЕ ВАШЕЙ СИСТЕМЫ...</h3>
+            <div class="progress-bar">
+                <div class="progress" id="scan-progress"></div>
+            </div>
+            <div id="scan-results">
+                <div class="vulnerability">Обнаружена уязвимость: Port 22 ОТКРЫТ</div>
+                <div class="vulnerability">Слабый пароль обнаружен: password123</div>
+                <div class="vulnerability">Браузер не обновлен: Chrome 90.0</div>
+                <div class="vulnerability danger">Подозрительная активность: ВЫ ОТСЛЕЖИВАЕТЕСЬ</div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Глитч оверлей -->
+    <div class="glitch-overlay"></div>
+
+    <!-- Джампскер -->
+    <div id="jumpscare" class="jumpscare" aria-hidden="true">
+        <div class="jumpscare-inner">
+            <div class="jumpscare-skull">☠</div>
+            <div class="jumpscare-text">НЕ ВХОДИ</div>
+        </div>
+    </div>
+
+    <!-- Виньетка и кровавые подтеки -->
+    <div class="vignette"></div>
+    <div class="blood-overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
